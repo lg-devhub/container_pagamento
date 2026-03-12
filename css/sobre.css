@@ -1,0 +1,275 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Montserrat';
+    }
+    
+    body{
+    background:#fff;
+    color:#fff;
+    }
+    
+    /* NAVBAR */
+    
+    .navbar{
+    
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:90px;
+    padding:0 70px;
+    background:#111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow: 3px 3px 1px 0 black;
+    }
+    
+    .logo-img{
+    height:80px;
+    transform:scale(1.6);
+    transform-origin:left center;
+    }
+    
+    .menu{
+    display:flex;
+    list-style:none;
+    gap:45px;
+    }
+    
+    .menu a{
+    text-decoration:none;
+    color:#f4f7fa;
+    font-size:18px;
+    font-weight:500;
+    transition:0.3s;
+    }
+    
+    .menu a:hover{
+    color:#00a86b;
+    }
+    
+    /* MAIN */
+    .sobre-main{
+    max-width:1200px;
+    margin:auto;
+    padding:90px 40px;
+    display:flex;
+    flex-direction:column;
+    gap:80px;
+    }
+    
+    .sobre-titulo{
+    text-align:center;
+    font-size:44px;
+    margin-bottom:10px;
+    color: #111;
+    }
+    
+    /* CARDS MEMBROS */
+    
+    .membro-detalhe{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    background:#111;
+    padding:40px;
+    border-radius:14px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.45);
+    transition:0.3s;
+    }
+    
+    .membro-detalhe:hover{
+    transform:translateY(-6px);
+    }
+    
+    /* inverter ordem */
+    
+    .reverse{
+    flex-direction:row-reverse;
+    }
+    
+    /* IMAGENS */
+    .membro-detalhe img{
+    width:260px;
+    aspect-ratio:9/16;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+    }
+    
+    /* TEXTO */
+    
+    .membro-texto{
+    max-width:600px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    }
+    
+    .membro-texto h2{
+    font-size:28px;
+    }
+    
+    .membro-texto h4{
+    font-size:18px;
+    color:#00a86b;
+    }
+    
+    .membro-texto p{
+    font-size:17px;
+    line-height:1.6;
+    opacity:0.9;
+    }
+    
+    /* FOOTER */
+    
+    .new-footer{
+    background:#111;
+    margin-top:90px;
+    }
+    
+    .footer-main{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 40px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+    }
+    
+    .footer-column{
+    flex:1;
+    min-width:200px;
+    }
+    
+    .footer-column h3{
+    margin-bottom:18px;
+    font-size:20px;
+    }
+    
+    .footer-column ul{
+    list-style:none;
+    }
+    
+    .footer-column ul li{
+    margin-bottom:10px;
+    }
+    
+    .footer-column a{
+    text-decoration:none;
+    color:#fff;
+    opacity:0.8;
+    }
+    
+    .footer-column a:hover{
+    opacity:1;
+    color:#00a86b;
+    }
+    
+    .contatos-footer{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    }
+    
+    .social-icons{
+    display:flex;
+    gap:20px;
+    font-size:24px;
+    }
+    
+    .social-icons a{
+    color:#fff;
+    transition:0.3s;
+    }
+    
+    .social-icons a:hover{
+    color:#00a86b;
+    transform:scale(1.2);
+    }
+    
+    /* rodapéee */
+    .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.1);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:25px 40px;
+    gap:20px;
+    }
+    
+    .footer-bottom-links{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    }
+    
+    .footer-bottom-links a{
+    text-decoration:none;
+    color:#f4f7fa;
+    font-size:14px;
+    opacity:0.8;
+    }
+    
+    .footer-bottom-links a:hover{
+    color:#00a86b;
+    }
+    
+    .direitos{
+    font-size:14px;
+    opacity:0.7;
+    }
+    
+    /* RESPONSIVO */
+    @media(max-width:900px){
+    .navbar{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+    gap:15px;
+    }
+    
+    .logo-img{
+    height:70px;
+    transform:scale(1.4);
+    }
+    
+    .menu{
+    gap:25px;
+    }
+    
+    .sobre-main{
+    padding:70px 30px;
+    }
+    
+    .sobre-titulo{
+    font-size:36px;
+    }
+    
+    .membro-detalhe{
+    flex-direction:column;
+    text-align:center;
+    }
+    
+    .reverse{
+    flex-direction:column;
+    }
+    
+    .membro-detalhe img{
+    width:220px;
+    }
+    
+    .footer-main{
+    flex-direction:column;
+    }
+    
+    .footer-bottom{
+    flex-direction:column;
+    text-align:center;
+    }
+    
+    }

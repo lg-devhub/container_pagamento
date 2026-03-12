@@ -1,0 +1,313 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Montserrat', sans-serif;    }
+    
+    body{
+    background:#111;
+    color:#f4f7fa;
+    }
+    
+    /* NAVBAR */
+    
+    .navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:90px;
+    padding:0 70px;
+    background:#111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    }
+    
+    .logo-img{
+    height:80px;
+    transform:scale(1.6);
+    transform-origin:left center;
+    }
+    
+    .menu{
+    display:flex;
+    list-style:none;
+    gap:45px;
+    }
+    
+.menu a{
+    text-decoration:none;
+    color:#f4f7fa;
+    font-size:18px;
+    font-weight:500;
+    transition:0.3s;
+}
+    
+    .menu a:hover{
+    color:#00a86b;
+    }
+    
+    .hero{
+    height:92vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    }
+    
+    .carousel{
+    display:flex;
+    width:300%;
+    height:100%;
+    animation:carousel 20s infinite ease-in-out;
+    }
+    
+    .slide{
+    position:relative;
+    width:100%;
+    height:100%;
+    flex-shrink:0;
+    }
+    
+    .slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:brightness(0.85);
+    }
+    
+    /* overlay */
+    
+    .overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.35);
+    }
+    
+    /* texto hero */
+    
+    .texto{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    max-width:800px;
+    }
+    
+    .texto h2{
+    font-size:60px;
+    margin-bottom:15px;
+    font-weight:600;
+    }
+    
+    .texto p{
+    font-size:24px;
+    opacity:0.9;
+    }
+    
+    /* ANIMAÇÃO CAROUSEL */
+    
+    @keyframes carousel{
+    0%{transform:translateX(0)}
+    30%{transform:translateX(0)}
+    35%{transform:translateX(-100%)}
+    65%{transform:translateX(-100%)}
+    70%{transform:translateX(-200%)}
+    95%{transform:translateX(-200%)}
+    100%{transform:translateX(0)}
+    }
+    
+    /* BOTÃO */
+    .area-button{
+    display:flex;
+    justify-content:center;
+    margin:70px 0;
+    }
+    
+    .meu-botao{
+    padding:20px 50px;
+    font-size:20px;
+    border:none;
+    border-radius:8px;
+    background:#00a86b;
+    color:#0b1e2d;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    }
+    
+    .meu-botao:hover{
+    transform:scale(1.05);
+    background:#00a86b;
+    }
+    
+    /* VANTAGENS */
+    
+    .vantagens-main{
+    max-width:1200px;
+    margin:auto;
+    padding:90px 40px;
+    display:flex;
+    flex-direction:column;
+    gap:70px;
+    color: #111;
+    }
+    
+    .vantagem-detalhe{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    background:#00a86b;
+    padding:40pX;
+    border-radius:14px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+    transition:0.3s;
+    }
+    
+    .vantagem-detalhe:hover{
+    transform:translateY(-6px);
+    }
+    
+    .reverse{
+    flex-direction:row-reverse;
+    }
+    .vantagem-icon{
+    font-size:70px;
+    color:#000;
+    min-width:80px;
+    }
+    
+    .vantagem-texto h2{
+    font-size:28px;
+    margin-bottom:12px;
+    }
+
+    .vantagem-texto p{
+    font-size:18px;
+    line-height:1.6;
+    opacity:0.9;
+    }
+    
+    /* FOOTER */
+    
+    .new-footer{
+    background:#111;
+    margin-top:90px;
+    }
+    
+    .footer-main{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 40px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+    }
+    
+    .footer-column{
+    flex:1;
+    min-width:200px;
+    }
+    
+    .footer-column h3{
+    margin-bottom:18px;
+    font-size:20px;
+    }
+    
+    .footer-column ul{
+    list-style:none;
+    }
+    
+    .footer-column ul li{
+    margin-bottom:10px;
+    }
+    
+    .footer-column a{
+    text-decoration:none;
+    color:#fff;
+    opacity:0.8;
+    }
+    
+    .footer-column a:hover{
+    opacity:1;
+    color:#00a86b;
+    }
+    
+    .contatos-footer{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    }
+    
+    .social-icons{
+    display:flex;
+    gap:20px;
+    font-size:24px;
+    }
+    
+    .social-icons a{
+    color:#fff;
+    transition:0.3s;
+    }
+    
+    .social-icons a:hover{
+    color:#00a86b;
+    transform:scale(1.2);
+    }
+    
+    .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.1);
+    text-align:center;
+    padding:25px;
+    font-size:14px;
+    opacity:0.7;
+    }
+    
+    /* RESPONSIVO */
+    
+    @media(max-width:900px){
+    .navbar{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+    gap:15px;
+    }
+    
+    .logo-img{
+    height:70px;
+    transform:scale(1.4);
+    }
+    
+    .menu{
+    gap:25px;
+    }
+    
+    .hero{
+    height:75vh;
+    }
+    
+    .texto h2{
+    font-size:36px;
+    }
+    
+    .texto p{
+    font-size:18px;
+    }
+    
+    .vantagem-detalhe{
+    flex-direction:column;
+    text-align:center;
+    }
+    
+    .reverse{
+    flex-direction:column;
+    }
+    
+    .footer-main{
+    flex-direction:column;
+    }
+}

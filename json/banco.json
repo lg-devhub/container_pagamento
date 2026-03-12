@@ -1,0 +1,18 @@
+{
+  "produtos": [
+    {
+      "nome": "Casa Familiar",
+      "imagem": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+      "descricao": "Espaço perfeito para famílias que querem conforto, modernidade e sustentabilidade.",
+      "preco": "A partir de R$ 75.000",
+      "botao": "Saiba Mais"
+    },
+    {
+      "nome": "Casa Premium",
+      "imagem": "../img/premiummhouse.png",
+      "descricao": "Modelo sofisticado com acabamento de alto padrão e arquitetura moderna.",
+      "preco": "A partir de R$ 120.000",
+      "botao": "Saiba Mais"
+    }
+  ]
+}
